@@ -1,0 +1,135 @@
+.medium-toolbar-arrow-under:after {
+  border-color: #242424 transparent transparent transparent;
+  top: 50px; }
+
+.medium-toolbar-arrow-over:before {
+  border-color: transparent transparent #242424 transparent;
+  top: -8px; }
+
+.medium-editor-toolbar {
+  background-color: #242424;
+  background: -webkit-linear-gradient(top, #242424, rgba(36, 36, 36, 0.75));
+  background: linear-gradient(to bottom, #242424, rgba(36, 36, 36, 0.75));
+  border: 1px solid #000;
+  border-radius: 5px;
+  box-shadow: 0 0 3px #000; }
+  .medium-editor-toolbar li button {
+    background-color: #242424;
+    background: -webkit-linear-gradient(top, #242424, rgba(36, 36, 36, 0.89));
+    background: linear-gradient(to bottom, #242424, rgba(36, 36, 36, 0.89));
+    border: 0;
+    border-right: 1px solid #000;
+    border-left: 1px solid #333;
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.3);
+    color: #fff;
+    height: 50px;
+    min-width: 50px;
+    -webkit-transition: background-color .2s ease-in;
+            transition: background-color .2s ease-in; }
+    .medium-editor-toolbar li button:hover {
+      background-color: #000;
+      color: yellow; }
+  .medium-editor-toolbar li .medium-editor-button-first {
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px; }
+  .medium-editor-toolbar li .medium-editor-button-last {
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px; }
+  .medium-editor-toolbar li .medium-editor-button-active {
+    background-color: #000;
+    background: -webkit-linear-gradient(top, #242424, rgba(0, 0, 0, 0.89));
+    background: linear-gradient(to bottom, #242424, rgba(0, 0, 0, 0.89));
+    color: #fff; }
+
+.medium-editor-toolbar-form {
+  background: #242424;
+  border-radius: 5px;
+  color: #999; }
+  .medium-editor-toolbar-form .medium-editor-toolbar-input {
+    background: #242424;
+    box-sizing: border-box;
+    color: #ccc;
+    height: 50px; }
+  .medium-editor-toolbar-form a {
+    color: #fff; }
+
+.medium-editor-toolbar-anchor-preview {
+  background: #242424;
+  border-radius: 5px;
+  color: #fff; }
+
+.medium-editor-placeholder:after {
+  color: #b3b3b1; }
+  
+  
+  
+  
+  
+  
+#medium_editor_wrap, .medium-editor-textarea {
+	min-height: 900px;
+}
+
+#medium_editor_wrap pre {
+    font-family: 'Menlo', monospace;
+    font-size: 15px;
+    background-color: #f0f0f0;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    color: #666;
+}
+
+
+#medium_editor_wrap blockquote {
+    display: block;
+    padding-left: 20px;
+    border-left: 6px solid #df0d32;
+    margin-left: -15px;
+    padding-left: 15px;
+    font-style: italic;
+    color: #555;
+}
+
+#medium_editor_wrap #container {
+    width: 960px;
+    margin: 30px auto;
+}
+
+#medium_editor_wrap #all-demos {
+    text-align: center;
+    border-bottom: 1px solid #dbdbdb;
+    padding-bottom: 40px;
+}
+
+#medium_editor_wrap .editable,
+#medium_editor_wrap .secondEditable
+ {
+    outline: none;
+    margin: 0 0 20px 0;
+    padding: 0 0 20px 0;
+    border: 1px solid #dbdbdb;
+    background-color: #F5F5F0;
+    -webkit-box-shadow: 0px 3px 15px 2px #F5F5F0;
+    -moz-box-shadow: 0px 3px 15px 2px #F5F5F0;
+    box-shadow: 0px 3px 15px 2px #F5F5F0;
+    padding: 10px;
+}
+
+#medium_editor_wrap #columns {
+    width: 90%;
+    margin: 30px auto;
+}
+
+#medium_editor_wrap .column-container {
+
+}
+
+#medium_editor_wrap .column {
+    vertical-align: top;
+    display: inline-block;
+    width: 30%;
+    margin: 10px 1%;
+}
+  
